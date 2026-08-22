@@ -1,0 +1,10 @@
+/server
+/client
+cmd/client/client
+cmd/server/server
+client_*
+*.exe
+!pkg/torsocket/bin/*.exe
+releases/
+.vendor/
+vendor/
